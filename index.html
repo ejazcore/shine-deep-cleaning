@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shine Deep Cleaning — Deep Home, Sofa & Carpet Cleaning in Lahore</title>
+<meta name="description" content="Shine Deep Cleaning Lahore. Deep home cleaning, sofa cleaning and carpet cleaning. Rated 4.3 on Google. Book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b2530;--teal:#0e7c86;--teal2:#14b8a6;--lime:#a3e635;--bg:#f4faf9;--card:#fff;--muted:#5b7280;--line:#dcebe8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+.logo{font-family:'Fraunces',serif;font-size:24px;font-weight:700}
+.logo span{color:var(--teal)}
+.logo small{display:block;font-family:'Plus Jakarta Sans';font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);font-weight:700}
+.links{display:flex;gap:26px;font-weight:600;font-size:15px}
+.links a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:#fff;padding:13px 24px;border-radius:999px;font-weight:800;font-size:15px;transition:.25s;border:none;cursor:pointer}
+.btn:hover{background:var(--ink);transform:translateY(-2px)}
+.btn.wa{background:#22c55e}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--line)}
+.hero{padding:56px 0 70px;background:radial-gradient(700px 400px at 85% 10%,#ccfbf1,transparent),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.badge{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:700;color:var(--teal)}
+h1{font-family:'Fraunces',serif;font-size:clamp(38px,5.4vw,62px);line-height:1.08;margin:18px 0 16px}
+h1 em{color:var(--teal);font-style:normal;position:relative}
+.lead{color:var(--muted);font-size:18px;max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 26px}
+.stats{display:flex;gap:34px;flex-wrap:wrap}
+.stats b{font-size:26px;display:block}
+.stats span{color:var(--muted);font-size:13px;font-weight:600}
+.hero-img{border-radius:28px;overflow:hidden;box-shadow:0 30px 60px rgba(11,37,48,.22);position:relative}
+.hero-img img{height:540px;width:100%;object-fit:cover}
+.float-card{position:absolute;left:18px;bottom:18px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 14px 34px rgba(0,0,0,.18);font-weight:800}
+.float-card span{display:block;color:var(--muted);font-size:12px;font-weight:600}
+section{padding:76px 0}
+.kicker{color:var(--teal);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:12px}
+h2{font-family:'Fraunces',serif;font-size:clamp(30px,4vw,44px);line-height:1.15;margin:10px 0 12px}
+.sub{color:var(--muted);max-width:620px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(11,37,48,.13)}
+.card img{height:210px;width:100%;object-fit:cover}
+.card-body{padding:24px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.card ul{list-style:none;margin-top:14px;font-size:14px;font-weight:600}
+.card li{padding:5px 0 5px 26px;position:relative}
+.card li:before{content:"✓";position:absolute;left:0;color:var(--teal2);font-weight:800}
+.why{background:var(--ink);color:#fff;border-radius:36px;padding:56px}
+.why .sub{color:#b7cdd4}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px}
+.why-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:24px}
+.why-item .ico{font-size:28px;margin-bottom:12px}
+.why-item p{color:#b7cdd4;font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.step b.num{width:46px;height:46px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:19px;margin-bottom:16px}
+.step p{color:var(--muted);font-size:15px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.gallery img{height:220px;width:100%;object-fit:cover;border-radius:18px}
+.areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{background:#fff;border:1px solid var(--line);padding:9px 16px;border-radius:999px;font-weight:700;font-size:14px}
+.faq{max-width:780px;margin:36px auto 0}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:19px 22px;font:inherit;font-weight:800;cursor:pointer;display:flex;justify-content:space-between;gap:14px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--muted)}
+.faq-a p{padding:0 22px 20px}
+.faq-item.open .faq-a{max-height:220px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:40px;background:#fff;border:1px solid var(--line);border-radius:32px;padding:46px;align-items:center}
+.book img{border-radius:22px;height:380px;width:100%;object-fit:cover}
+form{display:grid;gap:12px;margin-top:20px}
+input,select,textarea{font:inherit;padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--teal2);border-color:transparent}
+footer{background:var(--ink);color:#b7cdd4;padding:52px 0 96px;margin-top:20px}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer .logo{color:#fff}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:#22c55e;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:28px;box-shadow:0 14px 30px rgba(34,197,94,.45);animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.45)}70%{box-shadow:0 0 0 16px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.links{display:none}.hero-grid,.book{grid-template-columns:1fr}.grid3,.steps{grid-template-columns:1fr}.why-grid{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.why,.book{padding:30px 22px}.hero-img img{height:380px}.nav .btn{padding:10px 16px;font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#">Shine<span>.</span><small>Deep Cleaning · Lahore</small></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why Us</a><a href="#areas">Areas</a><a href="#faq">FAQ</a><a href="#book">Book</a></nav>
+  <a class="btn wa" href="https://wa.me/923234254301?text=Salam%2C%20mujhe%20cleaning%20book%20karni%20hai" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<div class="hero"><div class="wrap hero-grid">
+  <div class="reveal in">
+    <span class="badge">★ 4.3 on Google · 38 reviews · Lahore</span>
+    <h1>Ghar itna saaf,<br>ke <em>shine</em> kare.</h1>
+    <p class="lead">Deep home cleaning, sofa cleaning aur carpet cleaning, poore Lahore mein. Aap bas WhatsApp karein, baqi safai hum par chor dein.</p>
+    <div class="cta">
+      <a class="btn wa" href="https://wa.me/923234254301?text=Salam%2C%20mujhe%20cleaning%20book%20karni%20hai" target="_blank" rel="noopener">💬 WhatsApp par Book Karein</a>
+      <a class="btn ghost" href="tel:+923234254301">📞 0323 4254301</a>
+    </div>
+    <div class="stats">
+      <div><b>4.3 ★</b><span>Google rating</span></div>
+      <div><b>38</b><span>Google reviews</span></div>
+      <div><b>Lahore</b><span>Poora sheher cover</span></div>
+    </div>
+  </div>
+  <div class="hero-img reveal in">
+    <img src="images/hero.jpg" alt="Professional deep cleaning at home">
+    <div class="float-card">Deep Cleaning Experts<span>Home · Sofa · Carpet</span></div>
+  </div>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <p class="kicker reveal">Hamari Services</p>
+  <h2 class="reveal">Jo saaf karwana hai,<br>wo hum karte hain</h2>
+  <p class="sub reveal">Har service ke liye pehle WhatsApp par details bata dein, hum aap ko sahi mashwara aur time de dein ge. Koi chhupa charge nahi, baat pehle clear.</p>
+  <div class="grid3">
+    <article class="card reveal"><img src="images/living.jpg" alt="Deep home cleaning">
+      <div class="card-body"><h3>🏠 Deep Home Cleaning</h3>
+      <p>Poore ghar ki gehri safai, kamre, kitchen, bathroom, har kona. Eid, shadi ya shift hone se pehle best.</p>
+      <ul><li>Rooms aur floors ki deep safai</li><li>Kitchen aur bathroom scrubbing</li><li>Windows, fans aur doors</li></ul></div></article>
+    <article class="card reveal"><img src="images/sofa.jpg" alt="Sofa cleaning">
+      <div class="card-body"><h3>🛋️ Sofa Cleaning</h3>
+      <p>Sofa ke daagh, dhool aur badboo khatam. Fabric ko nuksan pohchaye baghair gehri safai.</p>
+      <ul><li>Daagh aur nishan saaf</li><li>Dhool aur germs khatam</li><li>Fresh khushboo wapas</li></ul></div></article>
+    <article class="card reveal"><img src="images/cleaning.jpg" alt="Carpet cleaning">
+      <div class="card-body"><h3>🧼 Carpet Cleaning</h3>
+      <p>Carpet aur rugs ki gehri safai, rang wapas aur narmi bhi. Bachon aur baron ke liye safe tareeqa.</p>
+      <ul><li>Gehri dhool nikalna</li><li>Daagh halke karna</li><li>Rang aur freshness wapas</li></ul></div></article>
+  </div>
+</div></section>
+
+<section id="why" style="padding-top:0"><div class="wrap"><div class="why reveal">
+  <p class="kicker" style="color:var(--lime)">Shine Hi Kyun?</p>
+  <h2>Safai sirf kaam nahi,<br>bharosa hai</h2>
+  <p class="sub">Google par 4.3 rating aur 38 reviews ke sath, Lahore ke log hum par bharosa karte hain.</p>
+  <div class="why-grid">
+    <div class="why-item"><div class="ico">⭐</div><h3>Google Rated</h3><p>4.3 rating, 38 reviews. Logon ka bharosa hi hamari pehchan hai.</p></div>
+    <div class="why-item"><div class="ico">🧴</div><h3>Apna Saman</h3><p>Cleaning ka saman aur machines hum khud late hain, aap ko kuch nahi karna.</p></div>
+    <div class="why-item"><div class="ico">⏰</div><h3>Time Par</h3><p>Jo time tay ho, usi par pohanchte hain. Aap ka waqt qeemti hai.</p></div>
+    <div class="why-item"><div class="ico">💬</div><h3>Asan Booking</h3><p>Sirf WhatsApp par message karein, call ki bhi zaroorat nahi.</p></div>
+  </div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <p class="kicker reveal">Tareeqa</p><h2 class="reveal">3 asan steps</h2>
+  <div class="steps">
+    <div class="step reveal"><b class="num">1</b><h3>WhatsApp Karein</h3><p>Kya saaf karwana hai aur apna area bata dein.</p></div>
+    <div class="step reveal"><b class="num">2</b><h3>Time Tay Karein</h3><p>Hum aap ko time aur tafseel confirm kar dein ge.</p></div>
+    <div class="step reveal"><b class="num">3</b><h3>Ghar Shine Kare</h3><p>Team aye gi, safai kare gi, aap aram se baithein.</p></div>
+  </div>
+  <div class="gallery reveal">
+    <img src="images/kitchen.jpg" alt="Clean kitchen"><img src="images/bathroom.jpg" alt="Clean bathroom">
+    <img src="images/home.jpg" alt="Clean home"><img src="images/living.jpg" alt="Clean living room">
+  </div>
+</div></section>
+
+<section id="areas" style="padding-top:0"><div class="wrap">
+  <p class="kicker reveal">Service Areas</p><h2 class="reveal">Lahore mein kahan kahan ate hain?</h2>
+  <p class="sub reveal">Calvary Ground se shuru karke poora Lahore cover karte hain. Apna area list mein na ho to WhatsApp par pooch lein.</p>
+  <div class="areas reveal">
+    <span class="chip">Calvary Ground</span><span class="chip">Cantt</span><span class="chip">DHA</span><span class="chip">Gulberg</span><span class="chip">Model Town</span><span class="chip">Johar Town</span><span class="chip">Bahria Town</span><span class="chip">Valencia Town</span><span class="chip">Wapda Town</span><span class="chip">Township</span><span class="chip">Askari</span><span class="chip">Faisal Town</span>
+  </div>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap">
+  <p class="kicker reveal" style="text-align:center">Aksar Sawal</p>
+  <h2 class="reveal" style="text-align:center">Jo log poochte hain</h2>
+  <div class="faq">
+    <div class="faq-item reveal"><button class="faq-q">Booking kese karun? <span>+</span></button><div class="faq-a"><p>WhatsApp par message kar dein ya call kar lein. Kya saaf karwana hai aur area bata dein, hum time confirm kar dein ge.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Saman mujhe dena hoga? <span>+</span></button><div class="faq-a"><p>Nahi, cleaning ka saman aur machines hum khud late hain.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Rate kese pata chalega? <span>+</span></button><div class="faq-a"><p>Rate kaam ki tafseel par hota hai, ghar ka size aur kya saaf karwana hai. WhatsApp par bata dein, hum pehle hi clear bata dein ge, koi chhupa charge nahi.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Kitna time lagta hai? <span>+</span></button><div class="faq-a"><p>Ye kaam par hai. Sofa ya carpet chand ghanton mein ho jata hai, poora ghar zyada time leta hai. Booking par hum andaza bata dein ge.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Mere area mein ate hain? <span>+</span></button><div class="faq-a"><p>Hum poora Lahore cover karte hain. Apna area WhatsApp par bata dein, confirm kar dein ge.</p></div></div>
+  </div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap"><div class="book reveal">
+  <div>
+    <p class="kicker">Booking</p><h2>Abhi book karein</h2>
+    <p class="sub">Form bharein, ye seedha hamare WhatsApp par aye ga. Ya direct call kar lein: <a href="tel:+923234254301" style="color:var(--teal);font-weight:800">0323 4254301</a></p>
+    <form id="bookForm">
+      <input id="fName" placeholder="Aap ka naam" required>
+      <select id="fService"><option>Deep Home Cleaning</option><option>Sofa Cleaning</option><option>Carpet Cleaning</option><option>Kitchen / Bathroom</option><option>Poora Ghar</option></select>
+      <input id="fArea" placeholder="Apna area (maslan DHA, Gulberg)" required>
+      <textarea id="fMsg" rows="3" placeholder="Kuch aur batana ho to likh dein"></textarea>
+      <button class="btn wa" type="submit">💬 WhatsApp par Bhejein</button>
+    </form>
+  </div>
+  <img src="images/home.jpg" alt="Shine Deep Cleaning Lahore">
+</div></div></section>
+
+<footer><div class="wrap foot">
+  <div><a class="logo" href="#">Shine<span>.</span><small>Deep Cleaning · Lahore</small></a>
+  <p style="margin-top:14px;max-width:320px">Deep home, sofa aur carpet cleaning poore Lahore mein. Google par 4.3 rating, 38 reviews.</p></div>
+  <div><h3 style="color:#fff;margin-bottom:12px">Rabta</h3>
+  <p>📞 <a href="tel:+923234254301">0323 4254301</a></p>
+  <p>💬 <a href="https://wa.me/923234254301" target="_blank" rel="noopener">WhatsApp karein</a></p>
+  <p>📍 Calvary Ground, Lahore</p></div>
+  <div><h3 style="color:#fff;margin-bottom:12px">Services</h3>
+  <p>Deep Home Cleaning</p><p>Sofa Cleaning</p><p>Carpet Cleaning</p></div>
+</div>
+<div class="wrap" style="margin-top:34px;font-size:13px">© 2026 Shine Deep Cleaning, Lahore. Tamam haqooq mehfooz hain.</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923234254301?text=Salam%2C%20mujhe%20cleaning%20book%20karni%20hai" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>{
+  const item=q.parentElement,open=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-q span').textContent='+'});
+  if(!open){item.classList.add('open');q.querySelector('span').textContent='−'}
+}));
+document.getElementById('bookForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const t=`Salam, mera naam ${fName.value} hai. Mujhe ${fService.value} karwani hai. Area: ${fArea.value}. ${fMsg.value}`;
+  window.open('https://wa.me/923234254301?text='+encodeURIComponent(t),'_blank');
+});
+</script>
+</body>
+</html>
